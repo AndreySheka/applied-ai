@@ -14,6 +14,7 @@
 
 - **Лекция 11. Геометрия камеры и двух видов:** [описание и запуск](labs/10_camera_geometry/README.md), [критерии](labs/10_camera_geometry/ASSESSMENT.md).
 - **Лекция 12. SfM и SLAM:** [описание и запуск](labs/11_sfm_slam/README.md), [критерии](labs/11_sfm_slam/ASSESSMENT.md).
+- **Лекция 13. Дифференцируемая графика, NeRF и 3DGS:** [описание и запуск](labs/12_differentiable_rendering/README.md), [критерии](labs/12_differentiable_rendering/ASSESSMENT.md).
 
 Код демонстрационного ноутбука можно использовать при выполнении работы.
 
